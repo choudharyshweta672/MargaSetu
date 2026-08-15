@@ -1,0 +1,163 @@
+export const commodityIntelligence = [
+  {
+    id: 'rice',
+    name: 'Rice (Paddy)',
+    hindiName: 'चावल / धान',
+    category: 'Cereal Grains',
+    expectedProduction: '28.4 Lakh MT',
+    projectedProduction: '19.7 Lakh MT',
+    supplyGap: '8.7 Lakh MT',
+    bufferStock: '14.2 Lakh MT (FCI)',
+    bufferDaysRemaining: 18,
+    shortageProbability: 68,
+    pricePressure: '+8% to +12%',
+    currentPrice: '₹38.50 / kg',
+    projectedPrice: '₹43.20 / kg',
+    riskStatus: 'CRITICAL',
+    majorDisruptedHubs: ['Guwahati', 'Nagaon', 'Silchar', 'Dhubri'],
+    demandTrend: 'High (PDS & Open Market)',
+    chartData: [
+      { month: 'Normal', production: 28.4, demand: 26.0, buffer: 14.2 },
+      { month: 'Disaster Impact', production: 19.7, demand: 26.0, buffer: 7.9 },
+      { month: 'Post-Rebalance', production: 24.2, demand: 26.0, buffer: 11.4 }
+    ]
+  },
+  {
+    id: 'wheat',
+    name: 'Wheat',
+    hindiName: 'गेहूं',
+    category: 'Cereal Grains',
+    expectedProduction: '14.8 Lakh MT',
+    projectedProduction: '13.9 Lakh MT',
+    supplyGap: '0.9 Lakh MT',
+    bufferStock: '22.6 Lakh MT (North Buffer)',
+    bufferDaysRemaining: 48,
+    shortageProbability: 18,
+    pricePressure: '+2% to +4%',
+    currentPrice: '₹29.00 / kg',
+    projectedPrice: '₹30.10 / kg',
+    riskStatus: 'SAFE',
+    majorDisruptedHubs: ['Patna transit corridor'],
+    demandTrend: 'Stable',
+    chartData: [
+      { month: 'Normal', production: 14.8, demand: 13.5, buffer: 22.6 },
+      { month: 'Disaster Impact', production: 13.9, demand: 13.5, buffer: 21.7 },
+      { month: 'Post-Rebalance', production: 14.5, demand: 13.5, buffer: 22.0 }
+    ]
+  },
+  {
+    id: 'maize',
+    name: 'Maize / Corn',
+    hindiName: 'मक्का',
+    category: 'Coarse Cereals / Feed',
+    expectedProduction: '9.2 Lakh MT',
+    projectedProduction: '7.1 Lakh MT',
+    supplyGap: '2.1 Lakh MT',
+    bufferStock: '3.4 Lakh MT',
+    bufferDaysRemaining: 21,
+    shortageProbability: 52,
+    pricePressure: '+9% to +14%',
+    currentPrice: '₹22.50 / kg',
+    projectedPrice: '₹25.80 / kg',
+    riskStatus: 'HIGH',
+    majorDisruptedHubs: ['Purnia', 'Saharsa', 'Katihar'],
+    demandTrend: 'High (Poultry & Cattle Feed Deficit)',
+    chartData: [
+      { month: 'Normal', production: 9.2, demand: 8.8, buffer: 3.4 },
+      { month: 'Disaster Impact', production: 7.1, demand: 8.8, buffer: 1.7 },
+      { month: 'Post-Rebalance', production: 8.4, demand: 8.8, buffer: 2.8 }
+    ]
+  },
+  {
+    id: 'pulses',
+    name: 'Pulses (Tur, Moong, Urad)',
+    hindiName: 'दालें (अरहर, मूंग, उड़द)',
+    category: 'Pulses & Legumes',
+    expectedProduction: '6.8 Lakh MT',
+    projectedProduction: '5.2 Lakh MT',
+    supplyGap: '1.6 Lakh MT',
+    bufferStock: '2.1 Lakh MT',
+    bufferDaysRemaining: 16,
+    shortageProbability: 61,
+    pricePressure: '+11% to +16%',
+    currentPrice: '₹124.00 / kg',
+    projectedPrice: '₹142.00 / kg',
+    riskStatus: 'CRITICAL',
+    majorDisruptedHubs: ['Latur', 'Kalaburagi', 'Beed'],
+    demandTrend: 'High (Daily Essential)',
+    chartData: [
+      { month: 'Normal', production: 6.8, demand: 6.5, buffer: 2.1 },
+      { month: 'Disaster Impact', production: 5.2, demand: 6.5, buffer: 0.8 },
+      { month: 'Post-Rebalance', production: 6.2, demand: 6.5, buffer: 1.6 }
+    ]
+  },
+  {
+    id: 'vegetables',
+    name: 'Perishable Vegetables',
+    hindiName: 'ताजा सब्जियां (आलू, प्याज, टमाटर)',
+    category: 'Horticulture',
+    expectedProduction: '16.5 Lakh MT',
+    projectedProduction: '11.2 Lakh MT',
+    supplyGap: '5.3 Lakh MT',
+    bufferStock: 'Cold storage at 42% accessibility',
+    bufferDaysRemaining: 6,
+    shortageProbability: 84,
+    pricePressure: '+22% to +35%',
+    currentPrice: '₹34.00 / kg avg',
+    projectedPrice: '₹48.00 / kg avg',
+    riskStatus: 'CRITICAL',
+    majorDisruptedHubs: ['Guwahati Subzi Mandi', 'Barpeta Greens', 'Tezpur'],
+    demandTrend: 'Inelastic / Immediate Deficit',
+    chartData: [
+      { month: 'Normal', production: 16.5, demand: 16.0, buffer: 4.5 },
+      { month: 'Disaster Impact', production: 11.2, demand: 16.0, buffer: 1.2 },
+      { month: 'Post-Rebalance', production: 14.8, demand: 16.0, buffer: 3.2 }
+    ]
+  },
+  {
+    id: 'oilseeds',
+    name: 'Oilseeds (Mustard & Soybean)',
+    hindiName: 'तिलहन (सरसों एवं सोयाबीन)',
+    category: 'Edible Oils',
+    expectedProduction: '8.4 Lakh MT',
+    projectedProduction: '6.9 Lakh MT',
+    supplyGap: '1.5 Lakh MT',
+    bufferStock: '3.8 Lakh MT',
+    bufferDaysRemaining: 24,
+    shortageProbability: 44,
+    pricePressure: '+6% to +10%',
+    currentPrice: '₹145.00 / Ltr',
+    projectedPrice: '₹158.00 / Ltr',
+    riskStatus: 'HIGH',
+    majorDisruptedHubs: ['Morigaon', 'Jalna', 'Kendrapara'],
+    demandTrend: 'Moderate-High',
+    chartData: [
+      { month: 'Normal', production: 8.4, demand: 8.0, buffer: 3.8 },
+      { month: 'Disaster Impact', production: 6.9, demand: 8.0, buffer: 2.7 },
+      { month: 'Post-Rebalance', production: 7.9, demand: 8.0, buffer: 3.4 }
+    ]
+  },
+  {
+    id: 'fruits',
+    name: 'Fruits (Banana, Citrus, Papaya)',
+    hindiName: 'फल (केला, नींबू, पपीता)',
+    category: 'Horticulture',
+    expectedProduction: '5.6 Lakh MT',
+    projectedProduction: '4.3 Lakh MT',
+    supplyGap: '1.3 Lakh MT',
+    bufferStock: 'Limited Shelf Life',
+    bufferDaysRemaining: 4,
+    shortageProbability: 72,
+    pricePressure: '+15% to +20%',
+    currentPrice: '₹60.00 / kg avg',
+    projectedPrice: '₹72.00 / kg avg',
+    riskStatus: 'HIGH',
+    majorDisruptedHubs: ['Goalpara Banana Hub', 'Darrang Orchards'],
+    demandTrend: 'Moderate',
+    chartData: [
+      { month: 'Normal', production: 5.6, demand: 5.2, buffer: 1.2 },
+      { month: 'Disaster Impact', production: 4.3, demand: 5.2, buffer: 0.4 },
+      { month: 'Post-Rebalance', production: 5.0, demand: 5.2, buffer: 0.9 }
+    ]
+  }
+];

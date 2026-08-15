@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #070d19;
+    color: #f1f5f9;
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom glowing glassmorphism & command center styling */
+.glass-panel {
+  background: rgba(14, 23, 42, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(30, 45, 77, 0.7);
+}
+
+.glass-panel-glow {
+  background: rgba(14, 23, 42, 0.85);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(0, 229, 255, 0.25);
+  box-shadow: 0 0 20px -5px rgba(0, 229, 255, 0.15);
+}
+
+.command-gradient {
+  background: linear-gradient(135deg, #070d19 0%, #0d1b2a 50%, #102a43 100%);
+}
+
+.hero-radial-glow {
+  background: radial-gradient(circle at 50% 30%, rgba(0, 229, 255, 0.12) 0%, rgba(7, 13, 25, 0) 70%);
+}
+
+/* Custom slim scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #070d19;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e2d4d;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00e5ff;
+}
+
+/* Leaflet dark theme tweaks */
+.leaflet-container {
+  background: #070d19 !important;
+  font-family: 'Inter', sans-serif;
+}
+
+.leaflet-popup-content-wrapper {
+  background: #0e172a !important;
+  color: #f8fafc !important;
+  border: 1px solid #1e2d4d !important;
+  border-radius: 8px !important;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.8) !important;
+}
+
+.leaflet-popup-tip {
+  background: #0e172a !important;
+  border: 1px solid #1e2d4d !important;
+}
+
+/* Pulse radar ring animation */
+@keyframes radar-ripple {
+  0% {
+    transform: scale(0.8);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(2.4);
+    opacity: 0;
+  }
+}
+
+.radar-ping {
+  animation: radar-ripple 2s cubic-bezier(0, 0.2, 0.8, 1) infinite;
+}
